@@ -28,7 +28,8 @@
 <h2>What is deleted</h2>
 <p>From Stride's server, together with the account:</p>
 <ul>
-<li>Your email address and password hash</li>
+<li>Your email address, and your password hash if you have one</li>
+<li>Your Google account's ID and email address, if you signed in with Google or connected it, and any unused note left from trying to connect Google</li>
 <li>Your plan: the date you signed up, whether you have Stride Pro and when it ends</li>
 <li>Your daily coach message, AI request, get-ready request, meal photo and goal setup counts, your daily count of free notes after a session with what Stride counted them to cost, and the random IDs of your recent coach messages, each with the day it was last used and a count of its requests since it last counted as a message (for a weekly plan Stride's server took for free, a count the server sets instead, so that up to two more of its requests count no message)</li>
 <li>Your coach allowance: the amount left, the time of the latest AI request it counted and the plan it was last used on</li>
@@ -46,11 +47,14 @@
 <li><strong>Your data on your phones:</strong> your logs, chats, photos, health data, GPS routes and settings stay on each phone until you remove them there. In the app, use Settings → Backup &amp; data → Delete all my data, on each phone you used. Do this before you delete the account, because afterwards Stride asks you to sign in before it opens and you can no longer reach it. Delete all my data also withdraws your agreement, so you have to agree again (which turns crash reports back on), choose Start fresh if Stride offers to restore your data, and skip the set-up guide, or leave cloud sync off in it, before you reach Settings → Account. If the account is already deleted, uninstall Stride, or clear its storage in Android Settings → Apps → Stride.</li>
 <li><strong>Copies you made:</strong> backup files in a backup folder you chose, exports you saved or shared, and Android's Google backup of Stride, which a reinstall can restore. Delete these yourself, in the folder or in your phone's Google backup settings.</li>
 <li><strong>Google Play:</strong> your subscription (see below) and Google's own purchase records, under Google's policies.</li>
+<li><strong>Google sign-in:</strong> if you signed in with Google or connected it, Google keeps its own record of that, under Google's policies, and Stride stays listed in your Google account until you remove it at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 <li><strong>RevenueCat:</strong> the customer record for your account ID, with your purchase history, under its own policy. Email us and we will have RevenueCat delete it.</li>
 <li><strong>Sentry:</strong> crash reports, kept under Sentry's retention. They carry a random install ID and are not linked to your account.</li>
 <li><strong>Anthropic (the AI coach chat):</strong> what the coach sent to Anthropic is governed by Anthropic's terms. Stride's server passed it on without keeping anything of yours from it, so Stride cannot delete it. Anthropic says it deletes API inputs and outputs within 30 days, and may keep a request its automated safety systems flag for up to 2 years.</li>
 <li><strong>Google (voice memos, meal photos, app screenshots, form-check videos, meal stat estimates and updates to the coach's notebook):</strong> what Stride sent to Google's Gemini API is governed by Google's terms. Stride's server passed it on without keeping it, so Stride cannot delete it. Form-check videos are deleted by Google automatically after about 48 hours.</li>
 <li><strong>Backups of Stride's server:</strong> Supabase's daily backups of the database can hold your account's records, the reports you sent on coach replies, and everything in a cloud sync copy except its photos, files and voice memos, for up to 7 more days. Of those files the backups hold only a list (each file's name, size and time).</li>
+<li><strong>Sign-in records:</strong> Supabase's sign-in service keeps its own records of sign-ins and of connecting Google, which can hold your email address, your IP address, your Google account's ID and, if you signed in with Google, your name.</li>
+<li><strong>Set-up step counts:</strong> how many new accounts reached each step of getting started, by the week they were made, counted only if the account's owner said yes in the app. They hold no account ID, so your part of them stays. Each time the server counts a step, it deletes the counts for weeks that began more than 24 months earlier.</li>
 <li><strong>Technical logs:</strong> Supabase, Expo, Stadia Maps, Amazon Web Services and Open Food Facts may keep logs of requests, such as your IP address, on their own schedules.</li>
 <li><strong>Connected services:</strong> anything inside Health Connect, Hevy or Google Calendar stays there. Remove Stride's access in each service's own settings.</li>
 </ul>
